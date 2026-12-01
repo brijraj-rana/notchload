@@ -136,3 +136,5 @@ swift build && swift test       # or open Package.swift in Xcode
 ## License
 
 [MIT](LICENSE)
+
+Designed by [Brijraj Rana](https://www.brijrajrana.com) and built with AI coding tools. More about Notchload at [brijrajrana.com/work/notchload](https://www.brijrajrana.com/work/notchload).
